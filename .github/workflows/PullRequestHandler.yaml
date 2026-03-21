@@ -2,7 +2,7 @@ name: 'Pull Request Build'
 
 on:
   pull_request:
-    branches: [ 'main' ]
+    branches: [ 'main', 'test' ]
   merge_group:
 
 concurrency:
